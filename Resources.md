@@ -1,1 +1,2 @@
-[Creality V2.2 wiring diagram](https://support.th3dstudio.com/helpcenter/creality-mega-2560-board-connections-cr-10s-dual-board/)
+[Creality V2.2 motherboard wiring diagram](https://support.th3dstudio.com/helpcenter/creality-mega-2560-board-connections-cr-10s-dual-board/)
+[CR-10 motherboard schematic](https://github.com/Creality3DPrinting/CR-10/blob/master/Circuit%20diagram/Motherboard/CR-10%20Schematic.pdf)
