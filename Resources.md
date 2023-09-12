@@ -1,0 +1,1 @@
+[Creality V2.2 wiring diagram](https://support.th3dstudio.com/helpcenter/creality-mega-2560-board-connections-cr-10s-dual-board/)
